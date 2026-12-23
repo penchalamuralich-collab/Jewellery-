@@ -1,0 +1,6 @@
+{
+  "name": "Kanchana Jewels",
+  "description": "Traditional South Indian bridal jewellery e-commerce storefront with 9 heritage collections, wishlist, shopping cart, bridal jewellery quiz coupons, checkout, and SQLite-backed admin dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
